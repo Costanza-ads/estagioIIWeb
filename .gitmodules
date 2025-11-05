@@ -1,0 +1,3 @@
+[submodule "Bookswap-frontend"]
+	path = Bookswap-frontend
+	url = https://github.com/RikeGIT/Bookswap.git
